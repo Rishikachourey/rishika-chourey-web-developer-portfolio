@@ -6,7 +6,7 @@
 
 This contains everything you need to run your app locally.
 
-View your app in AI Studio: https://ai.studio/apps/989b31d4-0311-43f5-94d6-a6c180614a74
+View My project On: https://web-developer-portfolio-chi.vercel.app/
 
 ## Run Locally
 
