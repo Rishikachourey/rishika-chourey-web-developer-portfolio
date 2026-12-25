@@ -162,14 +162,14 @@ export function WorkSection({
             </div>
 
             <div className="flex items-center gap-1 shrink-0 relative z-10">
-              <button
+              {/* <button
                 type="button"
                 onClick={() => onEditProject(project.id)}
                 aria-label={`Edit ${project.title}`}
                 className="p-2 rounded-md text-[#52525B] hover:text-[#111111] hover:bg-[#E4E4E7] transition-colors"
               >
                 <Pencil className="w-3.5 h-3.5" aria-hidden="true" />
-              </button>
+              </button> */}
               <a
                 href={liveUrl}
                 target="_blank"

@@ -43,14 +43,14 @@ export function Footer({ profile, onOpenEditor }: FooterProps) {
           >
             Email
           </a>
-          <button
+          {/* <button
             type="button"
             onClick={onOpenEditor}
             className="sculpt-btn inline-flex items-center gap-1.5 px-4 py-2 font-semibold text-[#111111] bg-white hover:bg-[#E5E7EB] transition-colors whitespace-nowrap shadow-sm"
           >
             <Pencil className="w-3.5 h-3.5" aria-hidden="true" />
             Edit Details
-          </button>
+          </button> */}
         </div>
       </div>
     </footer>

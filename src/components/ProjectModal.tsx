@@ -79,7 +79,7 @@ export function ProjectModal({
           </a>
 
           <div className="flex items-center gap-2 shrink-0">
-            <button
+            {/* <button
               type="button"
               onClick={() => {
                 onClose();
@@ -89,7 +89,7 @@ export function ProjectModal({
             >
               <Pencil className="w-3.5 h-3.5" aria-hidden="true" />
               Edit
-            </button>
+            </button> */}
             <button
               type="button"
               onClick={onClose}

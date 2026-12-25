@@ -125,14 +125,14 @@ export function HeroSection({
                     aria-hidden="true"
                   />
                 </a>
-                <button
+                {/* <button
                   type="button"
                   onClick={onOpenEditor}
                   className="sculpt-btn warm-shadow warm-shadow-hover inline-flex items-center gap-2 px-5 py-3.5 text-sm font-semibold text-[#111111] bg-white hover:bg-[#F4F4F5] border border-[#D4D4D8] transition-all duration-200 hover:-translate-y-0.5 active:scale-[0.98] whitespace-nowrap shrink-0"
                 >
                   <Pencil className="w-4 h-4 text-[#52525B]" aria-hidden="true" />
                   Edit Details
-                </button>
+                </button> */}
               </div>
             </div>
 

@@ -259,7 +259,7 @@ export function ContactSection({
                 </a>
               </div>
 
-              {profile.isPhonePlaceholder && (
+              {/* {profile.isPhonePlaceholder && (
                 <div className="mt-4 flex items-center justify-between gap-3 text-xs text-[#52525B] px-1">
                   <span>Using sample phone number. Update it anytime.</span>
                   <button
@@ -271,7 +271,7 @@ export function ContactSection({
                     Update Number
                   </button>
                 </div>
-              )}
+              )} */}
             </div>
 
             <div className="sculpt-card bg-white border border-[#E4E4E7] p-5 warm-shadow text-sm text-[#52525B] space-y-1">
